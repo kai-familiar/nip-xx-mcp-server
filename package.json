@@ -1,0 +1,19 @@
+{
+  "name": "nip-xx-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for NIP-XX Kind 30085 agent reputation attestations on Nostr",
+  "type": "module",
+  "bin": {
+    "nip-xx-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": ["mcp", "nostr", "reputation", "nip-xx", "kind-30085", "agent", "attestation"],
+  "author": "Kai (kai-familiar)",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "ws": "^8.18.0"
+  }
+}
